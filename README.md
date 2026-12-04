@@ -2,7 +2,7 @@
 
 Full-stack engineer who likes owning a product end to end: working out what people need, designing it, shipping it, and keeping it running in production.
 
-- 🛠️ **Currently building:** a phone agent that runs open-source LLMs on my own GPUs
+- 🛠️ **Currently building:** [Parity](https://github.com/sn-Victor/parity-pipeline), a Maya and Blender → USD → Unreal Engine 5 pipeline where the viewport matches the game
 - 🎓 **Studying:** Computer Science at Appalachian State (Dec 2027), Data Science Certificate
 - 💼 **Open to:** SWE internships and new opportunities
 
@@ -66,6 +66,8 @@ Side projects and experiments.
 
 | Project | What it is | Stack |
 |---------|------------|-------|
+| [Parity](https://github.com/sn-Victor/parity-pipeline) | Takes assets and cinematic shots from Maya and Blender through OpenUSD into Unreal Engine 5: shots bake into Level Sequences, one generated shader stays within 1/255 of a Python reference renderer, and 38 validation rules run in every app | `Python` `OpenUSD` `Maya` `Blender` `Unreal Engine 5` `HLSL` `GLSL` |
+| [Pressure Crew](https://sn-victor.github.io/#pressure-crew) *(closed testing)* | Co-op Roblox power-washing game: crews of 1 to 4 take jobs, clean properties to 100%, and spend what they earn on gear, a crew van and cosmetics | `Luau` `Rojo` `Wally` `Lune` |
 | Local AI phone agent *(in progress)* | Answers phone calls with an open-source LLM running on two local GPUs, tuned for low latency | `Twilio` `vLLM` `SGLang` `Qwen3` |
 
 ## 🧰 Stack

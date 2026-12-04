@@ -70,13 +70,19 @@ Side projects and experiments.
 
 ## 🧰 Stack
 
-**Frontend:** React, TypeScript, Next.js, Tailwind CSS, React Native (Expo)
+**Languages:** Python, C++, TypeScript, JavaScript, SQL, HLSL, GLSL, Luau, Swift
 
-**Backend:** Node.js, Bun, Python, tRPC, Hono, REST APIs
+**Animation and cinematic pipeline:** Autodesk Maya (Python, mayaUSD, Viewport 2.0 shaders), Blender (Python API, add-ons, custom render engine), Unreal Engine 5 (Editor Python, Level Sequences, Material Instances, Blueprints)
+
+**Graphics and USD:** OpenUSD (UsdGeom, UsdShade, UsdSkel, UsdLux), PBR shading, shader code generation, FBX, glTF, Alembic, NumPy
+
+**Frontend:** React, Next.js, Tailwind CSS, React Native (Expo)
+
+**Backend:** Node.js, Bun, tRPC, Hono, REST APIs, WebSockets
 
 **Data:** PostgreSQL, SQL Server, SQLite
 
-**Cloud and tools:** AWS (Amplify, CloudFront, S3, Route 53), Docker, GitHub Actions
+**Cloud and tools:** Git, GitHub Actions, pytest, Playwright, Docker, Linux, AWS (Amplify, CloudFront, S3, Route 53)
 
 **AI:** Claude API, local LLM serving
 
